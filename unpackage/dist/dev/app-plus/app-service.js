@@ -226,7 +226,7 @@ if (uni.restoreGlobal) {
       ])
     ]);
   }
-  const PagesIndexIndex = /* @__PURE__ */ _export_sfc(_sfc_main$1, [["render", _sfc_render], ["__file", "/Users/shanwenqian/Documents/HBuilderProjects/KeLeMe/pages/index/index.vue"]]);
+  const PagesIndexIndex = /* @__PURE__ */ _export_sfc(_sfc_main$1, [["render", _sfc_render], ["__file", "/Users/shanwenqian/resp/Keleme-front/pages/index/index.vue"]]);
   __definePage("pages/index/index", PagesIndexIndex);
   function formatAppLog(type, filename, ...args) {
     if (uni.__log__) {
@@ -246,7 +246,7 @@ if (uni.restoreGlobal) {
       formatAppLog("log", "at App.vue:10", "App Hide");
     }
   };
-  const App = /* @__PURE__ */ _export_sfc(_sfc_main, [["__file", "/Users/shanwenqian/Documents/HBuilderProjects/KeLeMe/App.vue"]]);
+  const App = /* @__PURE__ */ _export_sfc(_sfc_main, [["__file", "/Users/shanwenqian/resp/Keleme-front/App.vue"]]);
   function createApp() {
     const app = vue.createVueApp(App);
     return {
